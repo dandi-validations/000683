@@ -1,0 +1,31 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 03:08:54,827 [    INFO] Validating 1 file
+2026-12-13 03:08:58,443 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-13 03:08:58,940 [    INFO] [1/1] sub-subject1/sub-subject1_ophys.nwb: 2 issues
+2026-12-13 03:08:59,181 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 3
+By severity:
+  ERROR: 1
+  WARNING: 1
+  INFO: 1
+By validator:
+  dandi: 1
+  pynwb: 1
+  nwbinspector: 1
+By standard:
+  DANDI-LAYOUT: 1
+  NWB: 1
+  N/A: 1
+2026-12-13 03:08:59,182 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-03.08.52Z-4046.log
+2026-12-13 03:08:59,759 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-03.08.59Z-4696.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
